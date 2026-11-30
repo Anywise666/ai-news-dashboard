@@ -12,111 +12,123 @@
     <atom:link href="https://anywise666.github.io/ai-news-dashboard/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>60</ttl>
     <item>
+      <title><![CDATA[AI 晨报速览 · 11月30日]]></title>
+      <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：今日安静，无大事发生 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <guid isPermaLink="false">ai-news-daily-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-30/brief_zh.mp3" length="168768" type="audio/mpeg" />
+      <itunes:duration>90</itunes:duration>
+      <itunes:title><![CDATA[AI 晨报速览 · 11月30日]]></itunes:title>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：今日安静，无大事发生 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title><![CDATA[AI 晨报速览 · 11月28日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-28/brief_zh.mp3" length="325296" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月28日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
       <title><![CDATA[AI 晨报速览 · 11月27日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：FT 报道 Nvidia 暂停向东南亚四国发运服务器 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-27/brief_zh.mp3" length="418608" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月27日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：FT 报道 Nvidia 暂停向东南亚四国发运服务器 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
       <title><![CDATA[AI 晨报速览 · 11月26日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-26/brief_zh.mp3" length="411120" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月26日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
       <title><![CDATA[AI 晨报速览 · 11月25日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-25/brief_zh.mp3" length="363744" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月25日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
       <title><![CDATA[AI 晨报速览 · 11月24日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-11-24</guid>
       <pubDate>Tue, 24 Nov 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-24/brief_zh.mp3" length="429696" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月24日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
       <title><![CDATA[AI 晨报速览 · 11月23日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：OpenAI 提议以困惑度作为行业共享指标并公开内部预训练测量数据 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-23/brief_zh.mp3" length="354528" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月23日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：OpenAI 提议以困惑度作为行业共享指标并公开内部预训练测量数据 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
       <title><![CDATA[AI 晨报速览 · 11月22日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-11-22</guid>
       <pubDate>Sun, 22 Nov 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-22/brief_zh.mp3" length="358128" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月22日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
       <title><![CDATA[AI 晨报速览 · 11月21日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Thinking Machines Lab 发布可跑在笔记本上的开源权重模型 Inkling 2 Mini 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-11-21</guid>
       <pubDate>Sat, 21 Nov 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-21/brief_zh.mp3" length="373680" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月21日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Thinking Machines Lab 发布可跑在笔记本上的开源权重模型 Inkling 2 Mini 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
       <title><![CDATA[AI 晨报速览 · 11月20日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 登陆纳斯达克，开盘价 111 美元较发行价高出 33% 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-20/brief_zh.mp3" length="414288" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月20日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 登陆纳斯达克，开盘价 111 美元较发行价高出 33% 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
