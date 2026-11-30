@@ -9,6 +9,7 @@ AI 晨报双语播客音频生成器
 依赖: pip install edge-tts
 """
 import asyncio
+import gzip
 import json
 import os
 import re
@@ -27,13 +28,17 @@ if not os.path.isdir(AUDIO_ROOT):
 VOICE_ZH = "zh-CN-XiaoxiaoNeural"   # 中文女声
 VOICE_EN = "en-US-JennyNeural"      # 英文女声
 KEEP_DAYS = 30
-UA = {"User-Agent": "ai-news-podcast/1.0"}
+UA = {"User-Agent": "ai-news-podcast/1.0", "Accept-Encoding": "gzip"}
 
 
 def fetch_json(path):
     try:
         req = urllib.request.Request(BASE + path, headers=UA)
-        return json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8"))
+        resp = urllib.request.urlopen(req, timeout=30)
+        raw = resp.read()
+        if resp.headers.get("Content-Encoding", "").lower() == "gzip":
+            raw = gzip.decompress(raw)
+        return json.loads(raw.decode("utf-8"))
     except Exception as e:
         print("  [fetch fail]", path, repr(e)[:120])
         return None

@@ -10,6 +10,7 @@ AI 晨报双语播客 RSS（播客订阅源）
 import os
 import re
 import json
+import gzip
 import html
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -19,7 +20,7 @@ BASE = "https://aihot.news/api/v1"
 SITE = "https://anywise666.github.io/ai-news-dashboard"
 SITE_NAME = "AI 晨报 · 90秒速览播客"
 SITE_DESC = "每天一期，90 秒听懂当天最重要的 AI 资讯。头条 + 各板块要点，中英双语。"
-UA = {"User-Agent": "ai-news-podcast-feed/1.0"}
+UA = {"User-Agent": "ai-news-podcast-feed/1.0", "Accept-Encoding": "gzip"}
 MAX_EPISODES = 60   # RSS 中保留最近 N 期
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -34,7 +35,11 @@ def fetch_lead(date):
     """取当天头条标题作为 episode 副标题（失败返回空）"""
     try:
         req = urllib.request.Request(BASE + "/dailies/" + date, headers=UA)
-        j = json.loads(urllib.request.urlopen(req, timeout=20).read().decode("utf-8"))
+        resp = urllib.request.urlopen(req, timeout=20)
+        raw = resp.read()
+        if resp.headers.get("Content-Encoding", "").lower() == "gzip":
+            raw = gzip.decompress(raw)
+        j = json.loads(raw.decode("utf-8"))
         lead = (j.get("report") or {}).get("lead") or {}
         return lead.get("title") or ""
     except Exception:
