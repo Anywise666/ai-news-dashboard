@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T00:22:54.333552+00:00",
+  "items": {
+    "lead": {
+      "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+      "zh": "lead_zh.mp3"
+    },
+    "dty6g0cbqyqw94lwnyc6r6qg2": {
+      "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+      "zh": "dty6g0cbqyqw94lwnyc6r6qg2_zh.mp3",
+      "en": "dty6g0cbqyqw94lwnyc6r6qg2_en.mp3"
+    },
+    "v3h3v8b98rs158cldei2dgxf4": {
+      "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+      "zh": "v3h3v8b98rs158cldei2dgxf4_zh.mp3",
+      "en": "v3h3v8b98rs158cldei2dgxf4_en.mp3"
+    },
+    "iecwhia75qmpmniw0x32d4rst": {
+      "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
+      "zh": "iecwhia75qmpmniw0x32d4rst_zh.mp3",
+      "en": "iecwhia75qmpmniw0x32d4rst_en.mp3"
+    },
+    "cgrb73k4azcri6c69f3iu066h": {
+      "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+      "zh": "cgrb73k4azcri6c69f3iu066h_zh.mp3",
+      "en": "cgrb73k4azcri6c69f3iu066h_en.mp3"
+    },
+    "ad7vg3afd3adoivb1d5xzzqcz": {
+      "title": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码",
+      "zh": "ad7vg3afd3adoivb1d5xzzqcz_zh.mp3",
+      "en": "ad7vg3afd3adoivb1d5xzzqcz_en.mp3"
+    },
+    "ffrrvz6zmq5axo865jlny7d6w": {
+      "title": "NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台",
+      "zh": "ffrrvz6zmq5axo865jlny7d6w_zh.mp3"
+    },
+    "sjeh2vj0mhhup2ktj4echfxxp": {
+      "title": "OpenAI 2000 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑",
+      "zh": "sjeh2vj0mhhup2ktj4echfxxp_zh.mp3",
+      "en": "sjeh2vj0mhhup2ktj4echfxxp_en.mp3"
+    },
+    "x2ksebjgu4ea86lagfzjt2rjq": {
+      "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+      "zh": "x2ksebjgu4ea86lagfzjt2rjq_zh.mp3",
+      "en": "x2ksebjgu4ea86lagfzjt2rjq_en.mp3"
+    },
+    "m5k2bdm2cm6fp01pjso1w4hxi": {
+      "title": "NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent",
+      "zh": "m5k2bdm2cm6fp01pjso1w4hxi_zh.mp3"
+    },
+    "ealhuizdzcr8zma4n3sb315qg": {
+      "title": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy",
+      "zh": "ealhuizdzcr8zma4n3sb315qg_zh.mp3",
+      "en": "ealhuizdzcr8zma4n3sb315qg_en.mp3"
+    },
+    "z4eqhh1qy74gpxp4ipt3pk2yo": {
+      "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+      "zh": "z4eqhh1qy74gpxp4ipt3pk2yo_zh.mp3",
+      "en": "z4eqhh1qy74gpxp4ipt3pk2yo_en.mp3"
+    },
+    "ozkgyrhgjproaq8kp1mpin5gf": {
+      "title": "Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全",
+      "zh": "ozkgyrhgjproaq8kp1mpin5gf_zh.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
