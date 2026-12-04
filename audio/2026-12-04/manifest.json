@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T00:14:37.439988+00:00",
+  "items": {
+    "lead": {
+      "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
+      "zh": "lead_zh.mp3"
+    },
+    "lh39lmgejvzjio6dieq32pkd2": {
+      "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
+      "zh": "lh39lmgejvzjio6dieq32pkd2_zh.mp3",
+      "en": "lh39lmgejvzjio6dieq32pkd2_en.mp3"
+    },
+    "tjd9bbn0m2du6kv0uu4lx4hcs": {
+      "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
+      "zh": "tjd9bbn0m2du6kv0uu4lx4hcs_zh.mp3"
+    },
+    "naglf45177cbsywvvtc98aeq8": {
+      "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
+      "zh": "naglf45177cbsywvvtc98aeq8_zh.mp3",
+      "en": "naglf45177cbsywvvtc98aeq8_en.mp3"
+    },
+    "p9wcv8c5kykn1w3ua1xu01ij0": {
+      "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
+      "zh": "p9wcv8c5kykn1w3ua1xu01ij0_zh.mp3",
+      "en": "p9wcv8c5kykn1w3ua1xu01ij0_en.mp3"
+    },
+    "uoe9i1e84aptoxgf8nhk6zp68": {
+      "title": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型",
+      "zh": "uoe9i1e84aptoxgf8nhk6zp68_zh.mp3",
+      "en": "uoe9i1e84aptoxgf8nhk6zp68_en.mp3"
+    },
+    "xvlhbknjgzhvl3zpfxr3qsa0t": {
+      "title": "Cognition 完成 30 亿美元融资，估值达 780 亿美元",
+      "zh": "xvlhbknjgzhvl3zpfxr3qsa0t_zh.mp3",
+      "en": "xvlhbknjgzhvl3zpfxr3qsa0t_en.mp3"
+    },
+    "cixfia95kxof1q17n10fzpls1": {
+      "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+      "zh": "cixfia95kxof1q17n10fzpls1_zh.mp3",
+      "en": "cixfia95kxof1q17n10fzpls1_en.mp3"
+    },
+    "ad61oe340jk6j3nh81x1591d0": {
+      "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+      "zh": "ad61oe340jk6j3nh81x1591d0_zh.mp3",
+      "en": "ad61oe340jk6j3nh81x1591d0_en.mp3"
+    },
+    "k484dos1zae0nszd44tmmxtjy": {
+      "title": "Meta 用 AI 改进 AEGIS-128L 密码安全边际分析",
+      "zh": "k484dos1zae0nszd44tmmxtjy_zh.mp3",
+      "en": "k484dos1zae0nszd44tmmxtjy_en.mp3"
+    },
+    "se5rte1whdam0v3yy699kskjz": {
+      "title": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现",
+      "zh": "se5rte1whdam0v3yy699kskjz_zh.mp3"
+    },
+    "l1hqmz7nuxxq8l3uj5v269hbx": {
+      "title": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
+      "zh": "l1hqmz7nuxxq8l3uj5v269hbx_zh.mp3",
+      "en": "l1hqmz7nuxxq8l3uj5v269hbx_en.mp3"
+    },
+    "rqewu49razhy8anz26keaq4s8": {
+      "title": "Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码",
+      "zh": "rqewu49razhy8anz26keaq4s8_zh.mp3",
+      "en": "rqewu49razhy8anz26keaq4s8_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
