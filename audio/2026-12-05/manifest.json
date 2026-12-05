@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T00:33:25.696588+00:00",
+  "items": {
+    "lead": {
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "zh": "lead_zh.mp3"
+    },
+    "qstci8ya2akqdfr6xtc3nynqa": {
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "zh": "qstci8ya2akqdfr6xtc3nynqa_zh.mp3",
+      "en": "qstci8ya2akqdfr6xtc3nynqa_en.mp3"
+    },
+    "uepa6z2ds4czrd90eom9kg1c1": {
+      "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+      "zh": "uepa6z2ds4czrd90eom9kg1c1_zh.mp3",
+      "en": "uepa6z2ds4czrd90eom9kg1c1_en.mp3"
+    },
+    "l4dyurt3s2ni3h3vszs01mw78": {
+      "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+      "zh": "l4dyurt3s2ni3h3vszs01mw78_zh.mp3",
+      "en": "l4dyurt3s2ni3h3vszs01mw78_en.mp3"
+    },
+    "r5lkdmfkd21ij28hz1grhotyu": {
+      "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+      "zh": "r5lkdmfkd21ij28hz1grhotyu_zh.mp3",
+      "en": "r5lkdmfkd21ij28hz1grhotyu_en.mp3"
+    },
+    "xt73x4j0koi73h7h0za1i4rah": {
+      "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+      "zh": "xt73x4j0koi73h7h0za1i4rah_zh.mp3",
+      "en": "xt73x4j0koi73h7h0za1i4rah_en.mp3"
+    },
+    "dc1hnvve5qwfme72tu6bjuwdh": {
+      "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "zh": "dc1hnvve5qwfme72tu6bjuwdh_zh.mp3"
+    },
+    "ba11d27bcgmgsm9xksm1x4zhm": {
+      "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+      "zh": "ba11d27bcgmgsm9xksm1x4zhm_zh.mp3",
+      "en": "ba11d27bcgmgsm9xksm1x4zhm_en.mp3"
+    },
+    "ykpqhx2alv7ss0vxgwg92i9ez": {
+      "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+      "zh": "ykpqhx2alv7ss0vxgwg92i9ez_zh.mp3",
+      "en": "ykpqhx2alv7ss0vxgwg92i9ez_en.mp3"
+    },
+    "rdickp8zooc1r408faowh23p6": {
+      "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+      "zh": "rdickp8zooc1r408faowh23p6_zh.mp3"
+    },
+    "ih2qaor2jm39ytx1whcloy0cc": {
+      "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+      "zh": "ih2qaor2jm39ytx1whcloy0cc_zh.mp3",
+      "en": "ih2qaor2jm39ytx1whcloy0cc_en.mp3"
+    },
+    "m9d6jt4ft6bvmh6x21eopef12": {
+      "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+      "zh": "m9d6jt4ft6bvmh6x21eopef12_zh.mp3",
+      "en": "m9d6jt4ft6bvmh6x21eopef12_en.mp3"
+    },
+    "g7wvhko57mnad1e9ywaio0he8": {
+      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+      "zh": "g7wvhko57mnad1e9ywaio0he8_zh.mp3",
+      "en": "g7wvhko57mnad1e9ywaio0he8_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
