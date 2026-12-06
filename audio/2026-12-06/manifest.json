@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:19:01.001654+00:00",
+  "items": {
+    "lead": {
+      "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+      "zh": "lead_zh.mp3"
+    },
+    "ujdegcwcs84zpwby1npilkvrb": {
+      "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+      "zh": "ujdegcwcs84zpwby1npilkvrb_zh.mp3",
+      "en": "ujdegcwcs84zpwby1npilkvrb_en.mp3"
+    },
+    "sqbb92hcs1b2frvp8i677ffej": {
+      "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+      "zh": "sqbb92hcs1b2frvp8i677ffej_zh.mp3"
+    },
+    "gg2sz2b9b034enbcgwnhtjry2": {
+      "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+      "zh": "gg2sz2b9b034enbcgwnhtjry2_zh.mp3",
+      "en": "gg2sz2b9b034enbcgwnhtjry2_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
