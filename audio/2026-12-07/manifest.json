@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T00:22:22.833062+00:00",
+  "items": {
+    "lead": {
+      "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+      "zh": "lead_zh.mp3"
+    },
+    "is5kvohl0trevkcn7y0exjn48": {
+      "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+      "zh": "is5kvohl0trevkcn7y0exjn48_zh.mp3",
+      "en": "is5kvohl0trevkcn7y0exjn48_en.mp3"
+    },
+    "grgwbls2gm409v4vnzh5el8g9": {
+      "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "zh": "grgwbls2gm409v4vnzh5el8g9_zh.mp3",
+      "en": "grgwbls2gm409v4vnzh5el8g9_en.mp3"
+    },
+    "xxoh229389ls5p4v77o8sx32a": {
+      "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+      "zh": "xxoh229389ls5p4v77o8sx32a_zh.mp3",
+      "en": "xxoh229389ls5p4v77o8sx32a_en.mp3"
+    },
+    "ky4elc2n99ufxed6nny04x6q0": {
+      "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+      "zh": "ky4elc2n99ufxed6nny04x6q0_zh.mp3",
+      "en": "ky4elc2n99ufxed6nny04x6q0_en.mp3"
+    },
+    "t8i5y93eswhnsvizx4fpohrm6": {
+      "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
+      "zh": "t8i5y93eswhnsvizx4fpohrm6_zh.mp3",
+      "en": "t8i5y93eswhnsvizx4fpohrm6_en.mp3"
+    },
+    "esdmdcb323qh4itvayb0zzlpp": {
+      "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+      "zh": "esdmdcb323qh4itvayb0zzlpp_zh.mp3",
+      "en": "esdmdcb323qh4itvayb0zzlpp_en.mp3"
+    },
+    "ld81vvm5nmclj5b1cr9tebahi": {
+      "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+      "zh": "ld81vvm5nmclj5b1cr9tebahi_zh.mp3",
+      "en": "ld81vvm5nmclj5b1cr9tebahi_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
