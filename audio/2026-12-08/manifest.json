@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T00:08:25.517389+00:00",
+  "items": {
+    "lead": {
+      "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+      "zh": "lead_zh.mp3"
+    },
+    "z2t73byvtylpl830uom6uk14p": {
+      "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+      "zh": "z2t73byvtylpl830uom6uk14p_zh.mp3",
+      "en": "z2t73byvtylpl830uom6uk14p_en.mp3"
+    },
+    "hn1zhutmbcpt8d4me3s1155nh": {
+      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+      "zh": "hn1zhutmbcpt8d4me3s1155nh_zh.mp3",
+      "en": "hn1zhutmbcpt8d4me3s1155nh_en.mp3"
+    },
+    "akb92r29d71pr0h6pi4b90j6w": {
+      "title": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
+      "zh": "akb92r29d71pr0h6pi4b90j6w_zh.mp3",
+      "en": "akb92r29d71pr0h6pi4b90j6w_en.mp3"
+    },
+    "wovuxsvxusao5jzlb1zsfb4r5": {
+      "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
+      "zh": "wovuxsvxusao5jzlb1zsfb4r5_zh.mp3"
+    },
+    "t5l043l0vfow119a7gmgd4dcs": {
+      "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+      "zh": "t5l043l0vfow119a7gmgd4dcs_zh.mp3",
+      "en": "t5l043l0vfow119a7gmgd4dcs_en.mp3"
+    },
+    "q9azxqxg4bpkm5w589ez7ow13": {
+      "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+      "zh": "q9azxqxg4bpkm5w589ez7ow13_zh.mp3",
+      "en": "q9azxqxg4bpkm5w589ez7ow13_en.mp3"
+    },
+    "hnd22inik5hmn1ydr5uu1bzm5": {
+      "title": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章",
+      "zh": "hnd22inik5hmn1ydr5uu1bzm5_zh.mp3"
+    },
+    "f24tjrazygquprqcrny55k7ih": {
+      "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+      "zh": "f24tjrazygquprqcrny55k7ih_zh.mp3",
+      "en": "f24tjrazygquprqcrny55k7ih_en.mp3"
+    },
+    "n9ivcfclfbz7ucgt379yy4qzi": {
+      "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+      "zh": "n9ivcfclfbz7ucgt379yy4qzi_zh.mp3",
+      "en": "n9ivcfclfbz7ucgt379yy4qzi_en.mp3"
+    },
+    "xia13y0ms9jadbm3mq2zyy0rp": {
+      "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+      "zh": "xia13y0ms9jadbm3mq2zyy0rp_zh.mp3",
+      "en": "xia13y0ms9jadbm3mq2zyy0rp_en.mp3"
+    },
+    "txllhzwnsay4lsbmta5mk1f3t": {
+      "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+      "zh": "txllhzwnsay4lsbmta5mk1f3t_zh.mp3"
+    },
+    "vvv37dul17gqokz1zmxrrymkl": {
+      "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+      "zh": "vvv37dul17gqokz1zmxrrymkl_zh.mp3",
+      "en": "vvv37dul17gqokz1zmxrrymkl_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
