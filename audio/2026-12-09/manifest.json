@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T00:20:15.488694+00:00",
+  "items": {
+    "lead": {
+      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+      "zh": "lead_zh.mp3"
+    },
+    "ird94foverpioc7i9ypcc8lop": {
+      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+      "zh": "ird94foverpioc7i9ypcc8lop_zh.mp3",
+      "en": "ird94foverpioc7i9ypcc8lop_en.mp3"
+    },
+    "t4ph7ttikklrnxeku0mdrsh6q": {
+      "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
+      "zh": "t4ph7ttikklrnxeku0mdrsh6q_zh.mp3",
+      "en": "t4ph7ttikklrnxeku0mdrsh6q_en.mp3"
+    },
+    "wovuxsvxusao5jzlb1zsfb4r5": {
+      "title": "AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
+      "zh": "wovuxsvxusao5jzlb1zsfb4r5_zh.mp3"
+    },
+    "vt5jfvqcrsnuf3kgqdgewilx7": {
+      "title": "纽约时报起诉 SpaceX 称 Grok 侵权使用其新闻内容",
+      "zh": "vt5jfvqcrsnuf3kgqdgewilx7_zh.mp3"
+    },
+    "mdnbpchto936h3xvw6ocp92r1": {
+      "title": "Anthropic 禁止用 Claude 研究主流加密算法漏洞",
+      "zh": "mdnbpchto936h3xvw6ocp92r1_zh.mp3"
+    },
+    "lnyv9zrzkr45ruc04y4c8043i": {
+      "title": "研究者用 Claude 在公开望远镜档案中发现新的矮行星候选体",
+      "zh": "lnyv9zrzkr45ruc04y4c8043i_zh.mp3"
+    },
+    "vyidfimzzdlvaggg5j3inpio8": {
+      "title": "Anthropic 数学家称借助 Claude 攻克 41 年未解的 abc 猜想",
+      "zh": "vyidfimzzdlvaggg5j3inpio8_zh.mp3"
+    },
+    "za17kiaftocbs0wl194xy35pd": {
+      "title": "World Labs 发布 Atlas 技术报告：用自回归视角合成统一 3D 重建与生成",
+      "zh": "za17kiaftocbs0wl194xy35pd_zh.mp3",
+      "en": "za17kiaftocbs0wl194xy35pd_en.mp3"
+    },
+    "cnke140kohg990jnaiicqriyo": {
+      "title": "AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5",
+      "zh": "cnke140kohg990jnaiicqriyo_zh.mp3",
+      "en": "cnke140kohg990jnaiicqriyo_en.mp3"
+    },
+    "a5tj9xg0iw7j3or9y56gx2xv4": {
+      "title": "Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+      "zh": "a5tj9xg0iw7j3or9y56gx2xv4_zh.mp3",
+      "en": "a5tj9xg0iw7j3or9y56gx2xv4_en.mp3"
+    },
+    "mubutyih473hx06juaj7ii87n": {
+      "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+      "zh": "mubutyih473hx06juaj7ii87n_zh.mp3",
+      "en": "mubutyih473hx06juaj7ii87n_en.mp3"
+    },
+    "s8gkkfb024qfp3chqtkcgly37": {
+      "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+      "zh": "s8gkkfb024qfp3chqtkcgly37_zh.mp3",
+      "en": "s8gkkfb024qfp3chqtkcgly37_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
