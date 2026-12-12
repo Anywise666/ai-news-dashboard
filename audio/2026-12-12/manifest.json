@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T14:41:27.609766+00:00",
+  "items": {
+    "lead": {
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "zh": "lead_zh.mp3"
+    },
+    "mz54uur4c8h4i2f5qi6j6zn5d": {
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "zh": "mz54uur4c8h4i2f5qi6j6zn5d_zh.mp3",
+      "en": "mz54uur4c8h4i2f5qi6j6zn5d_en.mp3"
+    },
+    "u3g3yav6gde0byfmzgm3dek7h": {
+      "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+      "zh": "u3g3yav6gde0byfmzgm3dek7h_zh.mp3",
+      "en": "u3g3yav6gde0byfmzgm3dek7h_en.mp3"
+    },
+    "qyyrsr3luxlp9j6tgunrqtpph": {
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
+      "zh": "qyyrsr3luxlp9j6tgunrqtpph_zh.mp3",
+      "en": "qyyrsr3luxlp9j6tgunrqtpph_en.mp3"
+    },
+    "q2vsuwygfjp2wdqzqwnnd6iwj": {
+      "title": "Artificial Analysis 评测 GPT-6.3 Astra：智能指数仅次于 Claude Fable 5.2，单任务成本约低 4 倍",
+      "zh": "q2vsuwygfjp2wdqzqwnnd6iwj_zh.mp3",
+      "en": "q2vsuwygfjp2wdqzqwnnd6iwj_en.mp3"
+    },
+    "osf1vxi7amwf5gh5h9njgwk2p": {
+      "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+      "zh": "osf1vxi7amwf5gh5h9njgwk2p_zh.mp3",
+      "en": "osf1vxi7amwf5gh5h9njgwk2p_en.mp3"
+    },
+    "blao6mew5nsvwcp3u79bj1eyr": {
+      "title": "Kimi Work 上线 30+ 办公插件与技能录制功能，连接飞书、钉钉、Notion 等办公软件",
+      "zh": "blao6mew5nsvwcp3u79bj1eyr_zh.mp3",
+      "en": "blao6mew5nsvwcp3u79bj1eyr_en.mp3"
+    },
+    "ijrofyu8r934qmeocy5r371aq": {
+      "title": "OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务",
+      "zh": "ijrofyu8r934qmeocy5r371aq_zh.mp3",
+      "en": "ijrofyu8r934qmeocy5r371aq_en.mp3"
+    },
+    "uuh0lgkeousf9b3i11brtczuu": {
+      "title": "Anthropic 更新风险报告，将错对齐风险上调为低、AI 研发自动化风险上调为不确定",
+      "zh": "uuh0lgkeousf9b3i11brtczuu_zh.mp3",
+      "en": "uuh0lgkeousf9b3i11brtczuu_en.mp3"
+    },
+    "gkyu5n5hwe0sbm5898anbirw8": {
+      "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+      "zh": "gkyu5n5hwe0sbm5898anbirw8_zh.mp3"
+    },
+    "md8lup9p1y0oy6ry04u0f4tio": {
+      "title": "OpenAI 发布 GPT-6.3 Astra 系统卡：评估为生化能力 High 门槛",
+      "zh": "md8lup9p1y0oy6ry04u0f4tio_zh.mp3",
+      "en": "md8lup9p1y0oy6ry04u0f4tio_en.mp3"
+    },
+    "iyvpsavu7ei1gk00zwr297h7x": {
+      "title": "AMD MOAT 项目用 AI 智能体完成 127 个 CUDA 项目向 ROCm 的移植",
+      "zh": "iyvpsavu7ei1gk00zwr297h7x_zh.mp3",
+      "en": "iyvpsavu7ei1gk00zwr297h7x_en.mp3"
+    },
+    "vzn83235ldeqnp9bwwzvq7mld": {
+      "title": "OpenRouter 教程：用 Gemini 4 Neon、Nano Banana 3 和 Claude Fable 5.2 协作生成落地页",
+      "zh": "vzn83235ldeqnp9bwwzvq7mld_zh.mp3",
+      "en": "vzn83235ldeqnp9bwwzvq7mld_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
