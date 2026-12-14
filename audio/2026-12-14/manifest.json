@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T00:28:29.577287+00:00",
+  "items": {
+    "lead": {
+      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+      "zh": "lead_zh.mp3"
+    },
+    "ow10kqsgafqdww9560hrxw1dj": {
+      "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+      "zh": "ow10kqsgafqdww9560hrxw1dj_zh.mp3",
+      "en": "ow10kqsgafqdww9560hrxw1dj_en.mp3"
+    },
+    "x0elp4jpmq1w5lgk4dchajgeh": {
+      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+      "zh": "x0elp4jpmq1w5lgk4dchajgeh_zh.mp3",
+      "en": "x0elp4jpmq1w5lgk4dchajgeh_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
