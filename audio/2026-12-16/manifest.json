@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:19:52.138572+00:00",
+  "items": {
+    "lead": {
+      "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+      "zh": "lead_zh.mp3"
+    },
+    "ssgeznz3f2afa7a2dpstpjgmd": {
+      "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+      "zh": "ssgeznz3f2afa7a2dpstpjgmd_zh.mp3",
+      "en": "ssgeznz3f2afa7a2dpstpjgmd_en.mp3"
+    },
+    "vbj99a725hztidz61bhr44jg9": {
+      "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
+      "zh": "vbj99a725hztidz61bhr44jg9_zh.mp3",
+      "en": "vbj99a725hztidz61bhr44jg9_en.mp3"
+    },
+    "xaqp50jp6faxjsypexkf1kgu5": {
+      "title": "NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型",
+      "zh": "xaqp50jp6faxjsypexkf1kgu5_zh.mp3"
+    },
+    "inij3vlwkdlc1khqurrpj9uc1": {
+      "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
+      "zh": "inij3vlwkdlc1khqurrpj9uc1_zh.mp3",
+      "en": "inij3vlwkdlc1khqurrpj9uc1_en.mp3"
+    },
+    "eh0iexf5y3vo9ix7gvnu7ulle": {
+      "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
+      "zh": "eh0iexf5y3vo9ix7gvnu7ulle_zh.mp3",
+      "en": "eh0iexf5y3vo9ix7gvnu7ulle_en.mp3"
+    },
+    "i61lr1grz1yxgikhrvdru95ba": {
+      "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+      "zh": "i61lr1grz1yxgikhrvdru95ba_zh.mp3",
+      "en": "i61lr1grz1yxgikhrvdru95ba_en.mp3"
+    },
+    "u049f52f35npz4qf4469ag7ts": {
+      "title": "Anthropic 联合 OpenAI 与 Meta 披露破坏利用 Claude 的对俄欺骗性招募行动 GTG-23003",
+      "zh": "u049f52f35npz4qf4469ag7ts_zh.mp3",
+      "en": "u049f52f35npz4qf4469ag7ts_en.mp3"
+    },
+    "f2jls7x5b06no75au1d7qedp3": {
+      "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
+      "zh": "f2jls7x5b06no75au1d7qedp3_zh.mp3",
+      "en": "f2jls7x5b06no75au1d7qedp3_en.mp3"
+    },
+    "dtz3ls0zx7x4abl1gnr76hhs3": {
+      "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
+      "zh": "dtz3ls0zx7x4abl1gnr76hhs3_zh.mp3",
+      "en": "dtz3ls0zx7x4abl1gnr76hhs3_en.mp3"
+    },
+    "j8m8lgrm1pi0vwiutogf072bz": {
+      "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
+      "zh": "j8m8lgrm1pi0vwiutogf072bz_zh.mp3",
+      "en": "j8m8lgrm1pi0vwiutogf072bz_en.mp3"
+    },
+    "bv46ydj3kaw23qpp6k5zebenc": {
+      "title": "Anthropic 发布智能体团队规模化研究报告",
+      "zh": "bv46ydj3kaw23qpp6k5zebenc_zh.mp3",
+      "en": "bv46ydj3kaw23qpp6k5zebenc_en.mp3"
+    },
+    "e0loonoj1hlq2nooy5e5v9319": {
+      "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行",
+      "zh": "e0loonoj1hlq2nooy5e5v9319_zh.mp3",
+      "en": "e0loonoj1hlq2nooy5e5v9319_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
