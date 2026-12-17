@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T00:13:16.154860+00:00",
+  "items": {
+    "lead": {
+      "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+      "zh": "lead_zh.mp3"
+    },
+    "au5oijc16fue2ullwb7olq9b3": {
+      "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+      "zh": "au5oijc16fue2ullwb7olq9b3_zh.mp3",
+      "en": "au5oijc16fue2ullwb7olq9b3_en.mp3"
+    },
+    "trj8ox7yjzicdd9l368tzy30n": {
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+      "zh": "trj8ox7yjzicdd9l368tzy30n_zh.mp3",
+      "en": "trj8ox7yjzicdd9l368tzy30n_en.mp3"
+    },
+    "lfc8mef83mg3h5azkg983pf1g": {
+      "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+      "zh": "lfc8mef83mg3h5azkg983pf1g_zh.mp3"
+    },
+    "pipqitd25lumq17n3pn8wi2rk": {
+      "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
+      "zh": "pipqitd25lumq17n3pn8wi2rk_zh.mp3",
+      "en": "pipqitd25lumq17n3pn8wi2rk_en.mp3"
+    },
+    "e05s6quu3bbp42v0fvosnflpv": {
+      "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+      "zh": "e05s6quu3bbp42v0fvosnflpv_zh.mp3",
+      "en": "e05s6quu3bbp42v0fvosnflpv_en.mp3"
+    },
+    "cmx71k7ishpwnecmcqn5yih4k": {
+      "title": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人",
+      "zh": "cmx71k7ishpwnecmcqn5yih4k_zh.mp3",
+      "en": "cmx71k7ishpwnecmcqn5yih4k_en.mp3"
+    },
+    "hmhbcquxkzehr7jvcn4lrdihh": {
+      "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "zh": "hmhbcquxkzehr7jvcn4lrdihh_zh.mp3",
+      "en": "hmhbcquxkzehr7jvcn4lrdihh_en.mp3"
+    },
+    "isp0mdpetpp401f0jtvq2f33p": {
+      "title": "谷歌与FTC和解：缴10亿美元罚款，学校可停用AI工具",
+      "zh": "isp0mdpetpp401f0jtvq2f33p_zh.mp3"
+    },
+    "fhgfnjaowuz2vla2xx2bc0c83": {
+      "title": "Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击",
+      "zh": "fhgfnjaowuz2vla2xx2bc0c83_zh.mp3",
+      "en": "fhgfnjaowuz2vla2xx2bc0c83_en.mp3"
+    },
+    "wuikq8br4a3a5hro7qrh8zccp": {
+      "title": "Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12",
+      "zh": "wuikq8br4a3a5hro7qrh8zccp_zh.mp3",
+      "en": "wuikq8br4a3a5hro7qrh8zccp_en.mp3"
+    },
+    "h3jv5wnsib4aqtf3ulkft0cjr": {
+      "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
+      "zh": "h3jv5wnsib4aqtf3ulkft0cjr_zh.mp3",
+      "en": "h3jv5wnsib4aqtf3ulkft0cjr_en.mp3"
+    },
+    "gitnosb98u9b44ladv7w93mue": {
+      "title": "Vercel 详解 WebMCP：让网页把功能以工具形式暴露给 AI Agent 的浏览器 API",
+      "zh": "gitnosb98u9b44ladv7w93mue_zh.mp3",
+      "en": "gitnosb98u9b44ladv7w93mue_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
