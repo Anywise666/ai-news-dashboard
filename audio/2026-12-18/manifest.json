@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T00:22:48.687496+00:00",
+  "items": {
+    "lead": {
+      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "zh": "lead_zh.mp3"
+    },
+    "bjcwenk1d25weuy0sk1948562": {
+      "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+      "zh": "bjcwenk1d25weuy0sk1948562_zh.mp3",
+      "en": "bjcwenk1d25weuy0sk1948562_en.mp3"
+    },
+    "kx01o941ddigcat4ktxoam38c": {
+      "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
+      "zh": "kx01o941ddigcat4ktxoam38c_zh.mp3",
+      "en": "kx01o941ddigcat4ktxoam38c_en.mp3"
+    },
+    "pj7w0v8repoo9z0p9d5oa9jw1": {
+      "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
+      "zh": "pj7w0v8repoo9z0p9d5oa9jw1_zh.mp3",
+      "en": "pj7w0v8repoo9z0p9d5oa9jw1_en.mp3"
+    },
+    "tv5vn7rq37oez6a83ntirjoms": {
+      "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
+      "zh": "tv5vn7rq37oez6a83ntirjoms_zh.mp3",
+      "en": "tv5vn7rq37oez6a83ntirjoms_en.mp3"
+    },
+    "r3mkxwa60l7tzy94mmkxcytar": {
+      "title": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction",
+      "zh": "r3mkxwa60l7tzy94mmkxcytar_zh.mp3",
+      "en": "r3mkxwa60l7tzy94mmkxcytar_en.mp3"
+    },
+    "dyukb1psc5lgjgcgnhrksafx2": {
+      "title": "Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1",
+      "zh": "dyukb1psc5lgjgcgnhrksafx2_zh.mp3",
+      "en": "dyukb1psc5lgjgcgnhrksafx2_en.mp3"
+    },
+    "n6v3xarvnu83c2ls1f7fvkutl": {
+      "title": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch",
+      "zh": "n6v3xarvnu83c2ls1f7fvkutl_zh.mp3",
+      "en": "n6v3xarvnu83c2ls1f7fvkutl_en.mp3"
+    },
+    "cuyobrnr0tj0xwvixkqnaupvn": {
+      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "zh": "cuyobrnr0tj0xwvixkqnaupvn_zh.mp3",
+      "en": "cuyobrnr0tj0xwvixkqnaupvn_en.mp3"
+    },
+    "xwq8fr25f0xg85saouk7kjzzx": {
+      "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
+      "zh": "xwq8fr25f0xg85saouk7kjzzx_zh.mp3",
+      "en": "xwq8fr25f0xg85saouk7kjzzx_en.mp3"
+    },
+    "xqoqgfsws929v0tsa08ptujm6": {
+      "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
+      "zh": "xqoqgfsws929v0tsa08ptujm6_zh.mp3",
+      "en": "xqoqgfsws929v0tsa08ptujm6_en.mp3"
+    },
+    "txs8eb9is1enjhuvsg45gpuht": {
+      "title": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道",
+      "zh": "txs8eb9is1enjhuvsg45gpuht_zh.mp3",
+      "en": "txs8eb9is1enjhuvsg45gpuht_en.mp3"
+    },
+    "jdqlqh03jora0d8chn1na926q": {
+      "title": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录",
+      "zh": "jdqlqh03jora0d8chn1na926q_zh.mp3",
+      "en": "jdqlqh03jora0d8chn1na926q_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
