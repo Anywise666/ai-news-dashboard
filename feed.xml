@@ -12,6 +12,18 @@
     <atom:link href="https://anywise666.github.io/ai-news-dashboard/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>60</ttl>
     <item>
+      <title><![CDATA[AI 晨报速览 · 12月19日]]></title>
+      <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <guid isPermaLink="false">ai-news-daily-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-19/brief_zh.mp3" length="393408" type="audio/mpeg" />
+      <itunes:duration>90</itunes:duration>
+      <itunes:title><![CDATA[AI 晨报速览 · 12月19日]]></itunes:title>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title><![CDATA[AI 晨报速览 · 12月18日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
       <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>

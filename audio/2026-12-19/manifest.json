@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T00:19:00.126870+00:00",
+  "items": {
+    "lead": {
+      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "zh": "lead_zh.mp3"
+    },
+    "abk23wtff8x00mztbp95ucjyr": {
+      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "zh": "abk23wtff8x00mztbp95ucjyr_zh.mp3",
+      "en": "abk23wtff8x00mztbp95ucjyr_en.mp3"
+    },
+    "jhlk8z7oqi6pyf1e8mwhn54sy": {
+      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+      "zh": "jhlk8z7oqi6pyf1e8mwhn54sy_zh.mp3",
+      "en": "jhlk8z7oqi6pyf1e8mwhn54sy_en.mp3"
+    },
+    "yl0qhg7xs4nbcewrrdxk5wb7r": {
+      "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+      "zh": "yl0qhg7xs4nbcewrrdxk5wb7r_zh.mp3",
+      "en": "yl0qhg7xs4nbcewrrdxk5wb7r_en.mp3"
+    },
+    "mutz8svy1aatkx4m846dn4v9w": {
+      "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+      "zh": "mutz8svy1aatkx4m846dn4v9w_zh.mp3",
+      "en": "mutz8svy1aatkx4m846dn4v9w_en.mp3"
+    },
+    "svdwllxqwquedaimrfkuc8mzp": {
+      "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+      "zh": "svdwllxqwquedaimrfkuc8mzp_zh.mp3",
+      "en": "svdwllxqwquedaimrfkuc8mzp_en.mp3"
+    },
+    "ncud8tr81k9bv8lvmorwv0npz": {
+      "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
+      "zh": "ncud8tr81k9bv8lvmorwv0npz_zh.mp3",
+      "en": "ncud8tr81k9bv8lvmorwv0npz_en.mp3"
+    },
+    "w2tm1yd5j8y17f085qas7n8aq": {
+      "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
+      "zh": "w2tm1yd5j8y17f085qas7n8aq_zh.mp3",
+      "en": "w2tm1yd5j8y17f085qas7n8aq_en.mp3"
+    },
+    "yk9ob5p720fc50xh3rk4yl4sp": {
+      "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+      "zh": "yk9ob5p720fc50xh3rk4yl4sp_zh.mp3",
+      "en": "yk9ob5p720fc50xh3rk4yl4sp_en.mp3"
+    },
+    "e2ftdpvgpfmdh5cdxotbyqdfg": {
+      "title": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
+      "zh": "e2ftdpvgpfmdh5cdxotbyqdfg_zh.mp3",
+      "en": "e2ftdpvgpfmdh5cdxotbyqdfg_en.mp3"
+    },
+    "bn3fzoj4n12voxwsfkzn5mdjg": {
+      "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+      "zh": "bn3fzoj4n12voxwsfkzn5mdjg_zh.mp3",
+      "en": "bn3fzoj4n12voxwsfkzn5mdjg_en.mp3"
+    },
+    "qevzbvp3o1jsc3ov820uxlxt0": {
+      "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程",
+      "zh": "qevzbvp3o1jsc3ov820uxlxt0_zh.mp3",
+      "en": "qevzbvp3o1jsc3ov820uxlxt0_en.mp3"
+    },
+    "z3ii94hqkgmqb189a044npmpf": {
+      "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
+      "zh": "z3ii94hqkgmqb189a044npmpf_zh.mp3",
+      "en": "z3ii94hqkgmqb189a044npmpf_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
