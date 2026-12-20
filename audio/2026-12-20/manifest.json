@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T00:14:04.461534+00:00",
+  "items": {
+    "lead": {
+      "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
+      "zh": "lead_zh.mp3"
+    },
+    "iruqcyqcsswqea054et9a6z4q": {
+      "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
+      "zh": "iruqcyqcsswqea054et9a6z4q_zh.mp3"
+    },
+    "ej0g7lixcpajw3wrwq0lpjivr": {
+      "title": "OpenAI 模型 28 小时优化 Etched 芯片 kernel",
+      "zh": "ej0g7lixcpajw3wrwq0lpjivr_zh.mp3"
+    },
+    "t8e5wnpeqf46oi2cskss2y7fj": {
+      "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
+      "zh": "t8e5wnpeqf46oi2cskss2y7fj_zh.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
