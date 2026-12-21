@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T00:11:10.126713+00:00",
+  "items": {
+    "lead": {
+      "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+      "zh": "lead_zh.mp3"
+    },
+    "cf72s6ob1w2zuxfprnn05i7jv": {
+      "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+      "zh": "cf72s6ob1w2zuxfprnn05i7jv_zh.mp3"
+    },
+    "r28l9poux48rl4snexndjd5ij": {
+      "title": "OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移",
+      "zh": "r28l9poux48rl4snexndjd5ij_zh.mp3",
+      "en": "r28l9poux48rl4snexndjd5ij_en.mp3"
+    },
+    "xt7hp967zxcbqvxz03nny1q0b": {
+      "title": "OpenAI 承认 GPT-6.3 Astra 更容易在本应停手时继续行动",
+      "zh": "xt7hp967zxcbqvxz03nny1q0b_zh.mp3"
+    },
+    "flv25a9dmvw9dy4yals2bp92w": {
+      "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+      "zh": "flv25a9dmvw9dy4yals2bp92w_zh.mp3",
+      "en": "flv25a9dmvw9dy4yals2bp92w_en.mp3"
+    },
+    "e0bw9snz0fekljesw6zgboddz": {
+      "title": "Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用",
+      "zh": "e0bw9snz0fekljesw6zgboddz_zh.mp3",
+      "en": "e0bw9snz0fekljesw6zgboddz_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}

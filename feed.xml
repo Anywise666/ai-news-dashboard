@@ -12,6 +12,18 @@
     <atom:link href="https://anywise666.github.io/ai-news-dashboard/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>60</ttl>
     <item>
+      <title><![CDATA[AI 晨报速览 · 12月21日]]></title>
+      <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <guid isPermaLink="false">ai-news-daily-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-21/brief_zh.mp3" length="329760" type="audio/mpeg" />
+      <itunes:duration>90</itunes:duration>
+      <itunes:title><![CDATA[AI 晨报速览 · 12月21日]]></itunes:title>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title><![CDATA[AI 晨报速览 · 12月20日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
       <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
@@ -345,18 +357,6 @@
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月21日]]></itunes:title>
       <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Thinking Machines Lab 发布可跑在笔记本上的开源权重模型 Inkling 2 Mini 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title><![CDATA[AI 晨报速览 · 11月20日]]></title>
-      <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 登陆纳斯达克，开盘价 111 美元较发行价高出 33% 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
-      <guid isPermaLink="false">ai-news-daily-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:00 +0800</pubDate>
-      <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-20/brief_zh.mp3" length="414288" type="audio/mpeg" />
-      <itunes:duration>90</itunes:duration>
-      <itunes:title><![CDATA[AI 晨报速览 · 11月20日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 登陆纳斯达克，开盘价 111 美元较发行价高出 33% 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
