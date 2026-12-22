@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T00:18:55.671341+00:00",
+  "items": {
+    "lead": {
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "zh": "lead_zh.mp3"
+    },
+    "cj19hq0o4pk3rlkka8hl1v55d": {
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "zh": "cj19hq0o4pk3rlkka8hl1v55d_zh.mp3"
+    },
+    "qkhrryidmc6l63uj8wklbbqka": {
+      "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
+      "zh": "qkhrryidmc6l63uj8wklbbqka_zh.mp3",
+      "en": "qkhrryidmc6l63uj8wklbbqka_en.mp3"
+    },
+    "mg9dj01edyq4kqzw2ce4qbe1y": {
+      "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问",
+      "zh": "mg9dj01edyq4kqzw2ce4qbe1y_zh.mp3",
+      "en": "mg9dj01edyq4kqzw2ce4qbe1y_en.mp3"
+    },
+    "fd3mrdhlfckx33oj7n80s2la2": {
+      "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半",
+      "zh": "fd3mrdhlfckx33oj7n80s2la2_zh.mp3",
+      "en": "fd3mrdhlfckx33oj7n80s2la2_en.mp3"
+    },
+    "ji9jj19qdpawqgnlvdea9crrx": {
+      "title": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作",
+      "zh": "ji9jj19qdpawqgnlvdea9crrx_zh.mp3",
+      "en": "ji9jj19qdpawqgnlvdea9crrx_en.mp3"
+    },
+    "l5u4qxxnqnn1mksadrbbboynp": {
+      "title": "Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型",
+      "zh": "l5u4qxxnqnn1mksadrbbboynp_zh.mp3",
+      "en": "l5u4qxxnqnn1mksadrbbboynp_en.mp3"
+    },
+    "r50iezqcyhtqy4r7nfkgjoeav": {
+      "title": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取木马",
+      "zh": "r50iezqcyhtqy4r7nfkgjoeav_zh.mp3",
+      "en": "r50iezqcyhtqy4r7nfkgjoeav_en.mp3"
+    },
+    "mbn9upyl0gs94mjcdqlqo9mpo": {
+      "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
+      "zh": "mbn9upyl0gs94mjcdqlqo9mpo_zh.mp3",
+      "en": "mbn9upyl0gs94mjcdqlqo9mpo_en.mp3"
+    },
+    "lycowsoofeg1wyenyb3zu0miw": {
+      "title": "亚马逊与 Instinct 达成合作：可浏览商品，结账需转至 Alexa",
+      "zh": "lycowsoofeg1wyenyb3zu0miw_zh.mp3"
+    },
+    "rr0j3jfeyqdcvctrgrg1ihnmr": {
+      "title": "Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”",
+      "zh": "rr0j3jfeyqdcvctrgrg1ihnmr_zh.mp3",
+      "en": "rr0j3jfeyqdcvctrgrg1ihnmr_en.mp3"
+    },
+    "stu8o4wxet5dvipmbogjerqjk": {
+      "title": "LangChain 报告：当前模型在真实 Agent 场景中的四类失当行为",
+      "zh": "stu8o4wxet5dvipmbogjerqjk_zh.mp3",
+      "en": "stu8o4wxet5dvipmbogjerqjk_en.mp3"
+    },
+    "xw4v7mflrqdt922dxzgpitm64": {
+      "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行",
+      "zh": "xw4v7mflrqdt922dxzgpitm64_zh.mp3",
+      "en": "xw4v7mflrqdt922dxzgpitm64_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
