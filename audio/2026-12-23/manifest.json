@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T05:50:48.224324+00:00",
+  "items": {
+    "lead": {
+      "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
+      "zh": "lead_zh.mp3"
+    },
+    "r7esqa8l2ajp38b7t1g75e2os": {
+      "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
+      "zh": "r7esqa8l2ajp38b7t1g75e2os_zh.mp3",
+      "en": "r7esqa8l2ajp38b7t1g75e2os_en.mp3"
+    },
+    "zfzwxfa91mgzw3tn66ojfjojc": {
+      "title": "Cognition 实测 Claude Opus 5.6 以 57.6% 居 FrontierCode 2.0 编码榜首",
+      "zh": "zfzwxfa91mgzw3tn66ojfjojc_zh.mp3",
+      "en": "zfzwxfa91mgzw3tn66ojfjojc_en.mp3"
+    },
+    "slk6uh78mx8imgimnx0qed815": {
+      "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
+      "zh": "slk6uh78mx8imgimnx0qed815_zh.mp3",
+      "en": "slk6uh78mx8imgimnx0qed815_en.mp3"
+    },
+    "f1ut47bdbui5iu793ddtvv5qp": {
+      "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
+      "zh": "f1ut47bdbui5iu793ddtvv5qp_zh.mp3",
+      "en": "f1ut47bdbui5iu793ddtvv5qp_en.mp3"
+    },
+    "cu6hdvdqdy7kv9xxfbdc33dys": {
+      "title": "vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5",
+      "zh": "cu6hdvdqdy7kv9xxfbdc33dys_zh.mp3",
+      "en": "cu6hdvdqdy7kv9xxfbdc33dys_en.mp3"
+    },
+    "wn1gputkebhrh6liokj21v65b": {
+      "title": "美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战",
+      "zh": "wn1gputkebhrh6liokj21v65b_zh.mp3",
+      "en": "wn1gputkebhrh6liokj21v65b_en.mp3"
+    },
+    "z3xsjt89v6v8r4wbjicwguimh": {
+      "title": "Anthropic 复盘 AI 自我改进 14 天等待期试点：能力研究用量降至 0.3%",
+      "zh": "z3xsjt89v6v8r4wbjicwguimh_zh.mp3",
+      "en": "z3xsjt89v6v8r4wbjicwguimh_en.mp3"
+    },
+    "e11ipr2mv8rr2n230lvbmi675": {
+      "title": "Pluto Security 发现 Cursor 等多款 AI IDE 存在打开文件夹即可触发的零点击 RCE 风险",
+      "zh": "e11ipr2mv8rr2n230lvbmi675_zh.mp3",
+      "en": "e11ipr2mv8rr2n230lvbmi675_en.mp3"
+    },
+    "r1xbfrq4npflepmtttxcnjzah": {
+      "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
+      "zh": "r1xbfrq4npflepmtttxcnjzah_zh.mp3",
+      "en": "r1xbfrq4npflepmtttxcnjzah_en.mp3"
+    },
+    "nw891htt58rjw9nmhkl8q2rpp": {
+      "title": "Anthropic 发布报告：内部研究员 AI 智能体支出中位数一年增长约 100 倍",
+      "zh": "nw891htt58rjw9nmhkl8q2rpp_zh.mp3",
+      "en": "nw891htt58rjw9nmhkl8q2rpp_en.mp3"
+    },
+    "fjffzjmud5wmvza0oxttsr92o": {
+      "title": "Grok 团队复盘：两名工程师用 Grok Build Projects 一个月合并 6806 个 PR 构建 Android 应用",
+      "zh": "fjffzjmud5wmvza0oxttsr92o_zh.mp3",
+      "en": "fjffzjmud5wmvza0oxttsr92o_en.mp3"
+    },
+    "thhmcaj50fdr2eezqfgmhlj99": {
+      "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
+      "zh": "thhmcaj50fdr2eezqfgmhlj99_zh.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
