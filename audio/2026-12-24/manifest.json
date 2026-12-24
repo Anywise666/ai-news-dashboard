@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:54:47.585022+00:00",
+  "items": {
+    "lead": {
+      "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+      "zh": "lead_zh.mp3"
+    },
+    "hxbj8e55vff0f2q7icfaqk9yr": {
+      "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
+      "zh": "hxbj8e55vff0f2q7icfaqk9yr_zh.mp3",
+      "en": "hxbj8e55vff0f2q7icfaqk9yr_en.mp3"
+    },
+    "yj9u3etywnn4jz1cmkhzoidum": {
+      "title": "https://x.com/arena/status/2135240297693266172",
+      "zh": "yj9u3etywnn4jz1cmkhzoidum_zh.mp3",
+      "en": "yj9u3etywnn4jz1cmkhzoidum_en.mp3"
+    },
+    "qeo4xzr1jnr7j1drko0skwzzt": {
+      "title": "蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B",
+      "zh": "qeo4xzr1jnr7j1drko0skwzzt_zh.mp3",
+      "en": "qeo4xzr1jnr7j1drko0skwzzt_en.mp3"
+    },
+    "xca9yhc4as0bozcvqhc3r7am7": {
+      "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+      "zh": "xca9yhc4as0bozcvqhc3r7am7_zh.mp3",
+      "en": "xca9yhc4as0bozcvqhc3r7am7_en.mp3"
+    },
+    "akp9bo6ipq1yvb7esr0ovmb8z": {
+      "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
+      "zh": "akp9bo6ipq1yvb7esr0ovmb8z_zh.mp3",
+      "en": "akp9bo6ipq1yvb7esr0ovmb8z_en.mp3"
+    },
+    "xnh2gl12dw1k9uu35nnerzxfi": {
+      "title": "Cloudflare 前线复盘：如何防御 AI 驱动的网络攻击",
+      "zh": "xnh2gl12dw1k9uu35nnerzxfi_zh.mp3",
+      "en": "xnh2gl12dw1k9uu35nnerzxfi_en.mp3"
+    },
+    "mq3528ke354lui2r7zhsm2s9f": {
+      "title": "Berkeley RDI 发布 WiREBench 评测 AI 智能体逆向工程 Android 应用能力",
+      "zh": "mq3528ke354lui2r7zhsm2s9f_zh.mp3"
+    },
+    "cst392kx3c8u24phqym5rsyfr": {
+      "title": "Thinking Machines Lab 研究 Inkling 2 训练中的奖励寻求行为并开源四项评测基准",
+      "zh": "cst392kx3c8u24phqym5rsyfr_zh.mp3",
+      "en": "cst392kx3c8u24phqym5rsyfr_en.mp3"
+    },
+    "jiop160p1h2ic6govom4rx1zb": {
+      "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
+      "zh": "jiop160p1h2ic6govom4rx1zb_zh.mp3",
+      "en": "jiop160p1h2ic6govom4rx1zb_en.mp3"
+    },
+    "dzwow1qz8ndym8spncyee3lek": {
+      "title": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响",
+      "zh": "dzwow1qz8ndym8spncyee3lek_zh.mp3"
+    },
+    "g6yht4462h7k337nigq0ynl9a": {
+      "title": "Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制",
+      "zh": "g6yht4462h7k337nigq0ynl9a_zh.mp3",
+      "en": "g6yht4462h7k337nigq0ynl9a_en.mp3"
+    },
+    "p1xoq40vznusqjlmkdcjvh1i0": {
+      "title": "Pydantic AI 如何为智能体选择合适的大语言模型",
+      "zh": "p1xoq40vznusqjlmkdcjvh1i0_zh.mp3",
+      "en": "p1xoq40vznusqjlmkdcjvh1i0_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
