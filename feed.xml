@@ -12,6 +12,18 @@
     <atom:link href="https://anywise666.github.io/ai-news-dashboard/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>60</ttl>
     <item>
+      <title><![CDATA[AI 晨报速览 · 12月25日]]></title>
+      <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <guid isPermaLink="false">ai-news-daily-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-25/brief_zh.mp3" length="432144" type="audio/mpeg" />
+      <itunes:duration>90</itunes:duration>
+      <itunes:title><![CDATA[AI 晨报速览 · 12月25日]]></itunes:title>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title><![CDATA[AI 晨报速览 · 12月24日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
       <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>

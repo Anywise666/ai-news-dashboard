@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T00:09:28.312600+00:00",
+  "items": {
+    "lead": {
+      "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+      "zh": "lead_zh.mp3"
+    },
+    "wzusuwd43ezotysz17kgi1trm": {
+      "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+      "zh": "wzusuwd43ezotysz17kgi1trm_zh.mp3",
+      "en": "wzusuwd43ezotysz17kgi1trm_en.mp3"
+    },
+    "jb7upjaj134y0l17gewh0pdm0": {
+      "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
+      "zh": "jb7upjaj134y0l17gewh0pdm0_zh.mp3",
+      "en": "jb7upjaj134y0l17gewh0pdm0_en.mp3"
+    },
+    "lqfl06ja8j1nna6e8q788ivg4": {
+      "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+      "zh": "lqfl06ja8j1nna6e8q788ivg4_zh.mp3",
+      "en": "lqfl06ja8j1nna6e8q788ivg4_en.mp3"
+    },
+    "ns1p8pxhj6f3460xpynl27285": {
+      "title": "蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness",
+      "zh": "ns1p8pxhj6f3460xpynl27285_zh.mp3",
+      "en": "ns1p8pxhj6f3460xpynl27285_en.mp3"
+    },
+    "uvcey9dqk2c1m2hjzgsb5t1w2": {
+      "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+      "zh": "uvcey9dqk2c1m2hjzgsb5t1w2_zh.mp3",
+      "en": "uvcey9dqk2c1m2hjzgsb5t1w2_en.mp3"
+    },
+    "q1w8ecepaynjyod9t61ke40ok": {
+      "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+      "zh": "q1w8ecepaynjyod9t61ke40ok_zh.mp3",
+      "en": "q1w8ecepaynjyod9t61ke40ok_en.mp3"
+    },
+    "akjungtn94pzj8ltgnab0aroe": {
+      "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
+      "zh": "akjungtn94pzj8ltgnab0aroe_zh.mp3",
+      "en": "akjungtn94pzj8ltgnab0aroe_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
