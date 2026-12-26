@@ -12,6 +12,18 @@
     <atom:link href="https://anywise666.github.io/ai-news-dashboard/feed.xml" rel="self" type="application/rss+xml" />
     <ttl>60</ttl>
     <item>
+      <title><![CDATA[AI 晨报速览 · 12月26日]]></title>
+      <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <guid isPermaLink="false">ai-news-daily-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-26/brief_zh.mp3" length="355392" type="audio/mpeg" />
+      <itunes:duration>90</itunes:duration>
+      <itunes:title><![CDATA[AI 晨报速览 · 12月26日]]></itunes:title>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title><![CDATA[AI 晨报速览 · 12月25日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
       <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
@@ -134,13 +146,13 @@
     <item>
       <title><![CDATA[AI 晨报速览 · 12月15日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-12-15</guid>
       <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-15/brief_zh.mp3" length="408672" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 12月15日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -170,13 +182,13 @@
     <item>
       <title><![CDATA[AI 晨报速览 · 12月12日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：OpenAI 发布旗舰模型 GPT-6.3 Astra 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-12-12</guid>
       <pubDate>Sat, 12 Dec 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-12/brief_zh.mp3" length="441936" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 12月12日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：OpenAI 发布旗舰模型 GPT-6.3 Astra 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -194,25 +206,25 @@
     <item>
       <title><![CDATA[AI 晨报速览 · 12月10日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Google 宣布 Gemini agent for business 今日起全球推出 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-10/brief_zh.mp3" length="393120" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 12月10日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Google 宣布 Gemini agent for business 今日起全球推出 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
       <title><![CDATA[AI 晨报速览 · 12月09日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-09/brief_zh.mp3" length="403920" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 12月09日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -242,13 +254,13 @@
     <item>
       <title><![CDATA[AI 晨报速览 · 12月06日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-06/brief_zh.mp3" length="267984" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 12月06日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -266,13 +278,13 @@
     <item>
       <title><![CDATA[AI 晨报速览 · 12月04日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-04/brief_zh.mp3" length="409680" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 12月04日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -290,13 +302,13 @@
     <item>
       <title><![CDATA[AI 晨报速览 · 12月02日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-12-02/brief_zh.mp3" length="377856" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 12月02日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -326,13 +338,13 @@
     <item>
       <title><![CDATA[AI 晨报速览 · 11月27日]]></title>
       <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
+      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：FT 报道 Nvidia 暂停向东南亚四国发运服务器 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
       <guid isPermaLink="false">ai-news-daily-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 08:30:00 +0800</pubDate>
       <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-27/brief_zh.mp3" length="418608" type="audio/mpeg" />
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月27日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
+      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：FT 报道 Nvidia 暂停向东南亚四国发运服务器 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -345,30 +357,6 @@
       <itunes:duration>90</itunes:duration>
       <itunes:title><![CDATA[AI 晨报速览 · 11月26日]]></itunes:title>
       <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title><![CDATA[AI 晨报速览 · 11月25日]]></title>
-      <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
-      <guid isPermaLink="false">ai-news-daily-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 08:30:00 +0800</pubDate>
-      <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-25/brief_zh.mp3" length="363744" type="audio/mpeg" />
-      <itunes:duration>90</itunes:duration>
-      <itunes:title><![CDATA[AI 晨报速览 · 11月25日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title><![CDATA[AI 晨报速览 · 11月24日]]></title>
-      <link>https://anywise666.github.io/ai-news-dashboard/index.html</link>
-      <description><![CDATA[90 秒速览当天 AI 要闻。 今日头条：NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></description>
-      <guid isPermaLink="false">ai-news-daily-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 08:30:00 +0800</pubDate>
-      <enclosure url="https://anywise666.github.io/ai-news-dashboard/audio/2026-11-24/brief_zh.mp3" length="429696" type="audio/mpeg" />
-      <itunes:duration>90</itunes:duration>
-      <itunes:title><![CDATA[AI 晨报速览 · 11月24日]]></itunes:title>
-      <itunes:summary><![CDATA[90 秒速览当天 AI 要闻。 今日头条：NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会 完整日报：https://anywise666.github.io/ai-news-dashboard/index.html]]></itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
