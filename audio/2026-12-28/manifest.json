@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T00:22:24.540942+00:00",
+  "items": {
+    "lead": {
+      "title": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+      "zh": "lead_zh.mp3"
+    },
+    "ik7fiy5fvsmmbswgnp4yo40tn": {
+      "title": "Google DeepMind 为 Gemini 上线密码分析防护",
+      "zh": "ik7fiy5fvsmmbswgnp4yo40tn_zh.mp3"
+    },
+    "lmcb6x48m8lrai4qgt41srvh8": {
+      "title": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+      "zh": "lmcb6x48m8lrai4qgt41srvh8_zh.mp3",
+      "en": "lmcb6x48m8lrai4qgt41srvh8_en.mp3"
+    },
+    "f8vjtnt0nj67d65oi8j1wfk7q": {
+      "title": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
+      "zh": "f8vjtnt0nj67d65oi8j1wfk7q_zh.mp3",
+      "en": "f8vjtnt0nj67d65oi8j1wfk7q_en.mp3"
+    },
+    "jpn8ed6cf833qc6c9c329g4a9": {
+      "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+      "zh": "jpn8ed6cf833qc6c9c329g4a9_zh.mp3",
+      "en": "jpn8ed6cf833qc6c9c329g4a9_en.mp3"
+    },
+    "w9m0euhjf1378mz2wduqduhak": {
+      "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+      "zh": "w9m0euhjf1378mz2wduqduhak_zh.mp3",
+      "en": "w9m0euhjf1378mz2wduqduhak_en.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
