@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T00:19:20.498683+00:00",
+  "items": {
+    "lead": {
+      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "zh": "lead_zh.mp3"
+    },
+    "z8lm7o7bg4mrtkf71o04uf91n": {
+      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "zh": "z8lm7o7bg4mrtkf71o04uf91n_zh.mp3",
+      "en": "z8lm7o7bg4mrtkf71o04uf91n_en.mp3"
+    },
+    "tvbzozjbetq1x5qccrsou9myx": {
+      "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+      "zh": "tvbzozjbetq1x5qccrsou9myx_zh.mp3",
+      "en": "tvbzozjbetq1x5qccrsou9myx_en.mp3"
+    },
+    "mzti8kcgslisw4ahi68natth8": {
+      "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
+      "zh": "mzti8kcgslisw4ahi68natth8_zh.mp3",
+      "en": "mzti8kcgslisw4ahi68natth8_en.mp3"
+    },
+    "m4i6sdwo9kool7dr5cmnz7uim": {
+      "title": "Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一",
+      "zh": "m4i6sdwo9kool7dr5cmnz7uim_zh.mp3",
+      "en": "m4i6sdwo9kool7dr5cmnz7uim_en.mp3"
+    },
+    "dg6k2mbxim94urdp4dbep230k": {
+      "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
+      "zh": "dg6k2mbxim94urdp4dbep230k_zh.mp3",
+      "en": "dg6k2mbxim94urdp4dbep230k_en.mp3"
+    },
+    "zlwrepw8293fqyoxp0jnn5ywr": {
+      "title": "Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响",
+      "zh": "zlwrepw8293fqyoxp0jnn5ywr_zh.mp3"
+    }
+  },
+  "brief": "brief_zh.mp3"
+}
